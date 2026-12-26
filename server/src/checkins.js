@@ -129,7 +129,7 @@ export async function getAlert(db, alertId, user) {
   alert.events = await db.query(
     `SELECT ev.kind, ev.created_at, u.name AS actor_name
        FROM alert_events ev LEFT JOIN users u ON u.id = ev.actor_id
-      WHERE ev.alert_id = $1 ORDER BY ev.created_at, ev.id`,
+      WHERE ev.alert_id = $1 ORDER BY ev.id`,
     [alertId],
   );
   return alert;
