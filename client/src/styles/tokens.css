@@ -1,0 +1,47 @@
+/*
+ * The theme. Every colour, size and space in the app comes from here.
+ *
+ * Yellow has one meaning: a light is on, so this person is fine.
+ * Brick has one meaning: something needs attention.
+ */
+:root {
+  --areca: #14493a;
+  --areca-deep: #0d3429;
+  --leaf: #2c7357;
+  --lamp: #f5b82e;
+  --brick: #b03a26;
+
+  --ink: #16241f;
+  --ink-soft: #51625b;
+  --line: #d5dfda;
+  --line-strong: #83948c;
+  --mist: #eef3f0;
+  --surface: #ffffff;
+  --leaf-tint: #e0ede6;
+  --lamp-tint: #fdf1d3;
+  --lamp-ink: #6b4a00;
+  --brick-tint: #f9e6e2;
+
+  /* One family, drawn as a set for all four scripts. */
+  --font: 'Anek Malayalam Variable', 'Anek Devanagari Variable', 'Anek Bangla Variable', system-ui, sans-serif;
+
+  --text-s: 0.9375rem;
+  --text-m: 1.0625rem;
+  --text-l: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 2rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  --radius-control: 8px;
+  --radius-panel: 12px;
+  --control-height: 3rem;
+  --page: 70rem;
+}
